@@ -1,0 +1,14 @@
+C:\Users\Giviko\RiderProjects\HomeworkN5\HomeworkN5\bin\Debug\net10.0\HomeworkN5.exe
+C:\Users\Giviko\RiderProjects\HomeworkN5\HomeworkN5\bin\Debug\net10.0\HomeworkN5.deps.json
+C:\Users\Giviko\RiderProjects\HomeworkN5\HomeworkN5\bin\Debug\net10.0\HomeworkN5.runtimeconfig.json
+C:\Users\Giviko\RiderProjects\HomeworkN5\HomeworkN5\bin\Debug\net10.0\HomeworkN5.dll
+C:\Users\Giviko\RiderProjects\HomeworkN5\HomeworkN5\bin\Debug\net10.0\HomeworkN5.pdb
+C:\Users\Giviko\RiderProjects\HomeworkN5\HomeworkN5\obj\Debug\net10.0\HomeworkN5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Giviko\RiderProjects\HomeworkN5\HomeworkN5\obj\Debug\net10.0\HomeworkN5.AssemblyInfoInputs.cache
+C:\Users\Giviko\RiderProjects\HomeworkN5\HomeworkN5\obj\Debug\net10.0\HomeworkN5.AssemblyInfo.cs
+C:\Users\Giviko\RiderProjects\HomeworkN5\HomeworkN5\obj\Debug\net10.0\HomeworkN5.csproj.CoreCompileInputs.cache
+C:\Users\Giviko\RiderProjects\HomeworkN5\HomeworkN5\obj\Debug\net10.0\HomeworkN5.dll
+C:\Users\Giviko\RiderProjects\HomeworkN5\HomeworkN5\obj\Debug\net10.0\refint\HomeworkN5.dll
+C:\Users\Giviko\RiderProjects\HomeworkN5\HomeworkN5\obj\Debug\net10.0\HomeworkN5.pdb
+C:\Users\Giviko\RiderProjects\HomeworkN5\HomeworkN5\obj\Debug\net10.0\HomeworkN5.genruntimeconfig.cache
+C:\Users\Giviko\RiderProjects\HomeworkN5\HomeworkN5\obj\Debug\net10.0\ref\HomeworkN5.dll
